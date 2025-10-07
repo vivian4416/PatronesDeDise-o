@@ -1,0 +1,6 @@
+co\edu\unicauca\DesingPatterns\domain\adapter\AdaptadorServicioExternoTest.class
+co\edu\unicauca\DesingPatterns\domain\state\ProjectStateContextTest.class
+co\edu\unicauca\DesingPatterns\domain\state\EstadosIndividualesTest.class
+co\edu\unicauca\DesingPatterns\domain\state\ProyectoGradoIntegrationTest.class
+co\edu\unicauca\DesingPatterns\domain\adapter\ExternalServiceTest.class
+co\edu\unicauca\DesingPatterns\domain\adapter\CompanyTest.class
