@@ -1,0 +1,8 @@
+co\edu\unicauca\DesingPatterns\domain\facade\FacadeGestionAcademicaTest.class
+co\edu\unicauca\DesingPatterns\domain\decorator\PriorityProjectTest.class
+co\edu\unicauca\DesingPatterns\domain\state\EstadosIndividualesTest.class
+co\edu\unicauca\DesingPatterns\domain\state\ProyectoGradoIntegrationTest.class
+co\edu\unicauca\DesingPatterns\domain\adapter\CompanyTest.class
+co\edu\unicauca\DesingPatterns\domain\adapter\AdaptadorServicioExternoTest.class
+co\edu\unicauca\DesingPatterns\domain\state\ProjectStateContextTest.class
+co\edu\unicauca\DesingPatterns\domain\adapter\ExternalServiceTest.class
